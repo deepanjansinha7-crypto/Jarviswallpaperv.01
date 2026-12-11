@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.jarviswallpaper'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.example.jarviswallpaper'
+        minSdk 29
+        targetSdk 29
+        versionCode 1
+        versionName '1.0'
+    }
+}
